@@ -49,3 +49,7 @@ Lo que no aparezca, está prohibido.
 | R5    | `adminpc` y sólo `adminpc`, pueden entrar por SSH a las máquinas de la DMZ y al idp                          |
 | R6    | **La DMZ y Gestión** sólo pueden iniciar conexiones hacia Internet para actualizarse (80 y 443), DNS (53, TCP y UDP) y hora (UDP 123)  |
 | R7    | **Nada** de la DMZ puede iniciar conexiones hacia la LAN                                                      |
+
+# 4. Procedimiento para agregar una nueva regla al cortafuegos
+1. Agrego la regla al fichero `nftables.conf`
+2. Ejectuamos el script `/vagrant/gw/aplicar.sh` para **validar** y **confirmar** las reglas.
